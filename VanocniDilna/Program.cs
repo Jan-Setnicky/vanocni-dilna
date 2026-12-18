@@ -20,5 +20,8 @@ class Program
         {
             Console.WriteLine(d);
         }
+
+        Console.WriteLine("Počet dárků: " + darky.Count);
+        Console.ReadLine();
     }
 }
