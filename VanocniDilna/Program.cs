@@ -6,5 +6,14 @@ class Program
     {
         Console.OutputEncoding = System.Text.Encoding.UTF8;
         Console.WriteLine("Veselé Vánoce!");
+
+        List<string> darky = new List<string>();
+        string darek = "";
+        
+        do
+        {
+            darek = Console.ReadLine();
+            darky.Add(darek);
+        } while (darek != "");
     }
 }
