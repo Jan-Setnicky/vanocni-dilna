@@ -21,13 +21,16 @@ class Program
             }
         } while (nazev != "");
 
+        double CelkovaCena = 0;
         foreach (var d in darky)
         {
-            Console.WriteLine(d);
             Console.WriteLine("- " + d.Nazev);
+            CelkovaCena += d.Cena;
         }
-
+        
+        
         Console.WriteLine("Počet dárků: " + darky.Count);
+        Console.WriteLine("Cena dárků: " + CelkovaCena);
         Console.ReadLine();
     }
 }
