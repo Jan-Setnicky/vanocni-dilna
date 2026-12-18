@@ -7,18 +7,24 @@ class Program
         Console.OutputEncoding = System.Text.Encoding.UTF8;
         Console.WriteLine("Veselé Vánoce!");
 
-        List<string> darky = new List<string>();
-        string darek = "";
+        List<Darek> darky = new List<Darek>();
+        string nazev = "";
+        double cena = 0;
         
         do
         {
-            darek = Console.ReadLine();
-            darky.Add(darek);
-        } while (darek != "");
+            nazev = Console.ReadLine();
+            if (nazev != "")
+            {
+                cena = Double.Parse(Console.ReadLine());
+                darky.Add(new Darek(nazev, cena));
+            }
+        } while (nazev != "");
 
         foreach (var d in darky)
         {
             Console.WriteLine(d);
+            Console.WriteLine("- " + d.Nazev);
         }
 
         Console.WriteLine("Počet dárků: " + darky.Count);
