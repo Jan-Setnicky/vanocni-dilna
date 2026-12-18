@@ -15,5 +15,10 @@ class Program
             darek = Console.ReadLine();
             darky.Add(darek);
         } while (darek != "");
+
+        foreach (var d in darky)
+        {
+            Console.WriteLine(d);
+        }
     }
 }
